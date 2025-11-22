@@ -29,6 +29,10 @@ That's it! It will add a root bone at the center (0,0,0) and parent the hips to 
 ![Blender After](images/Blender_After.png)
 ![Unreal Engine Result](images/Unreal_Engine_With_RootBone.png)
 
+## Root Bone Issue Fixed
+
+https://github.com/user-attachments/assets/fb0d4f79-c306-4dbc-90e6-6a6a8bce3326
+
 ## License
 
 This tool is free for you to use for your own personal projects. However, it is **not** for commercial use. Please check the `LICENSE.md` file for details.
